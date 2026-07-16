@@ -1,0 +1,55 @@
+    .root {
+        -fx-background-color: #f4f6f9;
+    }
+
+    /* Login Card */
+    .login-card {
+        -fx-background-color: white;
+        -fx-padding: 30;
+        -fx-background-radius: 10;
+        -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 0, 5);
+    }
+
+    /* Title */
+    .title {
+        -fx-font-size: 22px;
+        -fx-font-weight: bold;
+        -fx-text-fill: #2c3e50;
+    }
+
+    /* Subtitle */
+    .subtitle {
+        -fx-font-size: 13px;
+        -fx-text-fill: #7f8c8d;
+    }
+
+    /* Input fields */
+    .input-field {
+        -fx-pref-width: 240;
+        -fx-pref-height: 35;
+        -fx-background-radius: 5;
+        -fx-border-radius: 5;
+        -fx-border-color: #dcdcdc;
+        -fx-padding: 0 10 0 10;
+    }
+
+    /* Login Button */
+    .login-button {
+        -fx-pref-width: 240;
+        -fx-pref-height: 38;
+        -fx-background-color: #2ecc71;
+        -fx-text-fill: white;
+        -fx-font-size: 14px;
+        -fx-font-weight: bold;
+        -fx-background-radius: 5;
+    }
+
+    .login-button:hover {
+        -fx-background-color: #27ae60;
+    }
+
+    /* Messages */
+    .message {
+        -fx-font-size: 13px;
+        -fx-font-weight: bold;
+    }

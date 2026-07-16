@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="431.0" prefWidth="718.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.technortal.Hotel_Booking_System.controller.RoomBookingListController">
+   <children>
+      <Label layoutX="244.0" layoutY="14.0" prefHeight="38.0" prefWidth="298.0" text="Your Booking Room List" textAlignment="CENTER" textFill="#60db4f">
+         <font>
+            <Font name="System Bold" size="21.0" />
+         </font>
+      </Label>
+      <TableView fixedCellSize="-5.0" layoutX="2.0" layoutY="64.0" prefHeight="340.0" prefWidth="737.0" style="-fx-background-color: lightyellow;">
+        <columns>
+          <TableColumn fx:id="roomNoColumn" prefWidth="96.8000214099884" text="Room No" />
+          <TableColumn fx:id="packageNameColumn" prefWidth="131.20004272460938" text="Package Name" />
+            <TableColumn fx:id="checkInColumn" prefWidth="96.00004577636719" text="CheckIn" />
+            <TableColumn fx:id="checkOutColumn" minWidth="0.0" prefWidth="95.199951171875" text="CheckOut" />
+            <TableColumn fx:id="priceColumn" minWidth="0.0" prefWidth="87.20001220703125" text="Price" />
+            <TableColumn fx:id="bookingRoomColumn" prefWidth="112.0" text="Bookingroom Qty" />
+            <TableColumn fx:id="totalPriceColumn" prefWidth="113.59991455078125" text="Total Price" />
+        </columns>
+      </TableView>
+      <Button fx:id="okBtn" layoutX="585.0" layoutY="404.0" mnemonicParsing="false" onAction="#okBtnClicked" prefHeight="26.0" prefWidth="66.0" style="-fx-background-color: lightgreen;" text="Ok" />
+      <Button fx:id="cancleBtn" layoutX="662.0" layoutY="404.0" mnemonicParsing="false" onAction="#cancleBtnClicked" prefHeight="26.0" prefWidth="66.0" style="-fx-background-color: lightgreen;" text="Cancle" />
+   </children>
+</AnchorPane>
