@@ -12,7 +12,7 @@ public class MiddleRoomPackageDao {
 
     public List<Middle_Class_room_Package> getAllPackage() {
         return jdbcTemplate.query(
-                "SELECT * FROM middle_room_package",
+                "SELECT * FROM middle_class_room_package",
                 new BeanPropertyRowMapper<>(Middle_Class_room_Package.class)
         );
     }

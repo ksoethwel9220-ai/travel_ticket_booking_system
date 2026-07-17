@@ -12,13 +12,13 @@ public class AddMiddleClassPackageDao {
 	private JdbcTemplate jdbcTemplate = DbConfig.getJdbcTemplate();
 
 	public List<Add_Middle_Class_Package> getAllPackage() {
-		return jdbcTemplate.query("SELECT * FROM add_middle_room_package",
+		return jdbcTemplate.query("SELECT * FROM add_middle_class_room_package",
 				new BeanPropertyRowMapper<>(Add_Middle_Class_Package.class));
 	}
 
 	public void insertMiddleClassPackage(Add_Middle_Class_Package add_middle_class_package) {
 		jdbcTemplate.update(
-				"insert into middle_room_package (roomNo,packageName, checkIn, checkOut, price) values (?,?,?,?,?)",
+				"insert into middle_class_room_package (room_no,package_name, check_in, check_out, price) values (?,?,?,?,?)",
 				add_middle_class_package.getRoomNo(), add_middle_class_package.getPackageName(),
 				add_middle_class_package.getCheckIn(), add_middle_class_package.getCheckOut(),
 				add_middle_class_package.getPrice());

@@ -18,7 +18,7 @@ public class AddLuxuryPackageDao {
 
 	public void insertLuxuryPackage(Add_Luxury_Package add_luxury_package) {
 		jdbcTemplate.update(
-				"insert into luxury_room_package (roomNo,packageName, checkIn, checkOut, price) values (?,?,?,?,?)",
+				"insert into luxury_room_package (room_no,package_name, check_in, check_out, price) values (?,?,?,?,?)",
 				add_luxury_package.getRoomNo(), add_luxury_package.getPackageName(), add_luxury_package.getCheckIn(),
 				add_luxury_package.getCheckOut(), add_luxury_package.getPrice());
 

@@ -15,9 +15,9 @@ public class DbConfig {
 	private static final JdbcTemplate jdbcTemplate;
 	static {
 		HikariConfig config = new HikariConfig();
-		config.setJdbcUrl("jdbc:mysql://localhost:3306/travel_ticker_booking_system");
+		config.setJdbcUrl("jdbc:mysql://localhost:3306/travel_ticket_booking_system");
 		config.setUsername("root");
-		config.setPassword("aurora");
+		config.setPassword("root");
 		config.setDriverClassName("com.mysql.cj.jdbc.Driver");
 		HikariDataSource dataSource = new HikariDataSource(config);
 		jdbcTemplate = new JdbcTemplate(dataSource);

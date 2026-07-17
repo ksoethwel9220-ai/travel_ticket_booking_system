@@ -126,7 +126,7 @@ public class AddLuxuryRoomController {
         addLuxuryRoomController.giveAddLuxuryPackage(add_luxury_package);
         Stage stage = new Stage();
         stage.setScene(new Scene(parent));
-        stage.setTitle("Add Luxuryroom Package");
+        stage.setTitle("Add Luxury room Package");
         stage.setResizable(false);
         stage.initModality(Modality.APPLICATION_MODAL);
         stage.show();

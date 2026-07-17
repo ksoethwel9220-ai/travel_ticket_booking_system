@@ -19,7 +19,7 @@ public class AddNormalPackageDao {
 
     public void insertNormalPackage(Add_Normal_Package add_normal_package) {
         jdbcTemplate.update(
-                "insert into normal_room_package (roomNo,packageName, checkIn, checkOut, price) values (?,?,?,?,?)",
+                "insert into normal_room_package (room_no,package_name, check_in, check_out, price) values (?,?,?,?,?)",
                 add_normal_package.getRoomNo(),
                 add_normal_package.getPackageName(),
                 add_normal_package.getCheckIn(),
